@@ -1,0 +1,304 @@
+{
+  "candidate_generation": "허용 연산 2종을 정답 직전 위치에 제안",
+  "threshold_nats": 0.3,
+  "traces": [
+    {
+      "prompt": [
+        "합계",
+        3,
+        4
+      ],
+      "gold": [
+        "7",
+        "점입니다",
+        "라고",
+        "기록",
+        "했다"
+      ],
+      "candidates": [
+        {
+          "operation": "더하기",
+          "arguments": [
+            3,
+            4
+          ],
+          "result": "7",
+          "no_call": 0.9706232694107274,
+          "call_only": 0.9706232694107274,
+          "with_result": 0.21478323062563218,
+          "gain": 0.7558400387850952,
+          "keep": true
+        },
+        {
+          "operation": "큰수",
+          "arguments": [
+            3,
+            4
+          ],
+          "result": "4",
+          "no_call": 0.9706232694107274,
+          "call_only": 0.9706232694107274,
+          "with_result": 1.512056663329174,
+          "gain": -0.5414333939184467,
+          "keep": false
+        }
+      ],
+      "action": "더하기"
+    },
+    {
+      "prompt": [
+        "담당",
+        3,
+        4
+      ],
+      "gold": [
+        "도서부",
+        "점입니다",
+        "라고",
+        "기록",
+        "했다"
+      ],
+      "candidates": [
+        {
+          "operation": "더하기",
+          "arguments": [
+            3,
+            4
+          ],
+          "result": "7",
+          "no_call": 0.07088837563370488,
+          "call_only": 0.07088837563370488,
+          "with_result": 1.4552553840005602,
+          "gain": -1.3843670083668553,
+          "keep": false
+        },
+        {
+          "operation": "큰수",
+          "arguments": [
+            3,
+            4
+          ],
+          "result": "4",
+          "no_call": 0.07088837563370488,
+          "call_only": 0.07088837563370488,
+          "with_result": 1.4552553840005602,
+          "gain": -1.3843670083668553,
+          "keep": false
+        }
+      ],
+      "action": "호출 없음"
+    }
+  ],
+  "training_question_count": 162,
+  "action_counts": {
+    "합계": {
+      "더하기": 81
+    },
+    "담당": {
+      "호출 없음": 81
+    }
+  },
+  "test_answers": [
+    {
+      "question": [
+        "합계",
+        10,
+        1
+      ],
+      "gold": "11",
+      "before": "10",
+      "action": "더하기",
+      "after": "11"
+    },
+    {
+      "question": [
+        "합계",
+        10,
+        2
+      ],
+      "gold": "12",
+      "before": "10",
+      "action": "더하기",
+      "after": "12"
+    },
+    {
+      "question": [
+        "합계",
+        10,
+        3
+      ],
+      "gold": "13",
+      "before": "10",
+      "action": "더하기",
+      "after": "13"
+    },
+    {
+      "question": [
+        "합계",
+        10,
+        4
+      ],
+      "gold": "14",
+      "before": "10",
+      "action": "더하기",
+      "after": "14"
+    },
+    {
+      "question": [
+        "합계",
+        10,
+        5
+      ],
+      "gold": "15",
+      "before": "10",
+      "action": "더하기",
+      "after": "15"
+    },
+    {
+      "question": [
+        "합계",
+        10,
+        6
+      ],
+      "gold": "16",
+      "before": "10",
+      "action": "더하기",
+      "after": "16"
+    },
+    {
+      "question": [
+        "합계",
+        10,
+        7
+      ],
+      "gold": "17",
+      "before": "10",
+      "action": "더하기",
+      "after": "17"
+    },
+    {
+      "question": [
+        "합계",
+        10,
+        8
+      ],
+      "gold": "18",
+      "before": "10",
+      "action": "더하기",
+      "after": "18"
+    },
+    {
+      "question": [
+        "합계",
+        10,
+        9
+      ],
+      "gold": "19",
+      "before": "10",
+      "action": "더하기",
+      "after": "19"
+    },
+    {
+      "question": [
+        "담당",
+        10,
+        1
+      ],
+      "gold": "도서부",
+      "before": "도서부",
+      "action": "호출 없음",
+      "after": "도서부"
+    },
+    {
+      "question": [
+        "담당",
+        10,
+        2
+      ],
+      "gold": "도서부",
+      "before": "도서부",
+      "action": "호출 없음",
+      "after": "도서부"
+    },
+    {
+      "question": [
+        "담당",
+        10,
+        3
+      ],
+      "gold": "도서부",
+      "before": "도서부",
+      "action": "호출 없음",
+      "after": "도서부"
+    },
+    {
+      "question": [
+        "담당",
+        10,
+        4
+      ],
+      "gold": "도서부",
+      "before": "도서부",
+      "action": "호출 없음",
+      "after": "도서부"
+    },
+    {
+      "question": [
+        "담당",
+        10,
+        5
+      ],
+      "gold": "도서부",
+      "before": "도서부",
+      "action": "호출 없음",
+      "after": "도서부"
+    },
+    {
+      "question": [
+        "담당",
+        10,
+        6
+      ],
+      "gold": "도서부",
+      "before": "도서부",
+      "action": "호출 없음",
+      "after": "도서부"
+    },
+    {
+      "question": [
+        "담당",
+        10,
+        7
+      ],
+      "gold": "도서부",
+      "before": "도서부",
+      "action": "호출 없음",
+      "after": "도서부"
+    },
+    {
+      "question": [
+        "담당",
+        10,
+        8
+      ],
+      "gold": "도서부",
+      "before": "도서부",
+      "action": "호출 없음",
+      "after": "도서부"
+    },
+    {
+      "question": [
+        "담당",
+        10,
+        9
+      ],
+      "gold": "도서부",
+      "before": "도서부",
+      "action": "호출 없음",
+      "after": "도서부"
+    }
+  ],
+  "test_correct_before": 9,
+  "test_correct_after": 18,
+  "test_total": 18
+}

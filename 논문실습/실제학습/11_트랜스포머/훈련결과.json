@@ -1,0 +1,322 @@
+{
+  "training_sequences": 52,
+  "held_out_sequences": 12,
+  "tokens_including_end": 48,
+  "correct_tokens": 46,
+  "exact_sequences": 11,
+  "rows": [
+    {
+      "step": 0,
+      "training_token_nll": 22.835091
+    },
+    {
+      "step": 100,
+      "training_token_nll": 0.724207
+    },
+    {
+      "step": 200,
+      "training_token_nll": 0.087403
+    },
+    {
+      "step": 300,
+      "training_token_nll": 0.046589
+    },
+    {
+      "step": 400,
+      "training_token_nll": 0.001545
+    },
+    {
+      "step": 500,
+      "training_token_nll": 0.000289
+    },
+    {
+      "step": 600,
+      "training_token_nll": 7.2e-05
+    },
+    {
+      "step": 700,
+      "training_token_nll": 2.1e-05
+    },
+    {
+      "step": 800,
+      "training_token_nll": 7e-06
+    },
+    {
+      "step": 900,
+      "training_token_nll": 2e-06
+    }
+  ],
+  "same_prefix_same_logits": true,
+  "future_attention_mass": 0.0,
+  "first_held_out": {
+    "source": [
+      2,
+      4,
+      2
+    ],
+    "target": [
+      3,
+      5,
+      3,
+      1
+    ],
+    "greedy": [
+      3,
+      5,
+      3,
+      1
+    ]
+  },
+  "each_held_out": [
+    {
+      "source": [
+        2,
+        4,
+        2
+      ],
+      "target": [
+        3,
+        5,
+        3,
+        1
+      ],
+      "greedy": [
+        3,
+        5,
+        3,
+        1
+      ],
+      "exact": true
+    },
+    {
+      "source": [
+        3,
+        4,
+        4
+      ],
+      "target": [
+        4,
+        5,
+        5,
+        1
+      ],
+      "greedy": [
+        4,
+        5,
+        5,
+        1
+      ],
+      "exact": true
+    },
+    {
+      "source": [
+        3,
+        4,
+        5
+      ],
+      "target": [
+        4,
+        5,
+        2,
+        1
+      ],
+      "greedy": [
+        4,
+        5,
+        2,
+        1
+      ],
+      "exact": true
+    },
+    {
+      "source": [
+        4,
+        2,
+        3
+      ],
+      "target": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "greedy": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "exact": true
+    },
+    {
+      "source": [
+        3,
+        5,
+        3
+      ],
+      "target": [
+        4,
+        2,
+        4,
+        1
+      ],
+      "greedy": [
+        4,
+        2,
+        4,
+        1
+      ],
+      "exact": true
+    },
+    {
+      "source": [
+        5,
+        3,
+        4
+      ],
+      "target": [
+        2,
+        4,
+        5,
+        1
+      ],
+      "greedy": [
+        2,
+        4,
+        5,
+        1
+      ],
+      "exact": true
+    },
+    {
+      "source": [
+        5,
+        3,
+        5
+      ],
+      "target": [
+        2,
+        4,
+        2,
+        1
+      ],
+      "greedy": [
+        2,
+        4,
+        2,
+        1
+      ],
+      "exact": true
+    },
+    {
+      "source": [
+        5,
+        2,
+        3
+      ],
+      "target": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "greedy": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "exact": true
+    },
+    {
+      "source": [
+        2,
+        5,
+        3
+      ],
+      "target": [
+        3,
+        2,
+        4,
+        1
+      ],
+      "greedy": [
+        3,
+        2,
+        4,
+        1
+      ],
+      "exact": true
+    },
+    {
+      "source": [
+        5,
+        4,
+        4
+      ],
+      "target": [
+        2,
+        5,
+        5,
+        1
+      ],
+      "greedy": [
+        2,
+        5,
+        5,
+        1
+      ],
+      "exact": true
+    },
+    {
+      "source": [
+        2,
+        3,
+        4
+      ],
+      "target": [
+        3,
+        4,
+        5,
+        1
+      ],
+      "greedy": [
+        3,
+        4,
+        5,
+        1
+      ],
+      "exact": true
+    },
+    {
+      "source": [
+        2,
+        5,
+        5
+      ],
+      "target": [
+        3,
+        2,
+        2,
+        1
+      ],
+      "greedy": [
+        3,
+        2,
+        1,
+        -1
+      ],
+      "exact": false
+    }
+  ],
+  "software": "2.13.0",
+  "model_parameters": 21184,
+  "architecture": {
+    "width": 32,
+    "heads": 4,
+    "encoder_blocks": 1,
+    "decoder_blocks": 1,
+    "batch_sequences": 52,
+    "device": "CPU"
+  }
+}

@@ -1,0 +1,262 @@
+[
+  {
+    "variant": "sequence",
+    "training_index_layouts": 1,
+    "edit_all_fields_match": true,
+    "initial_query_encoding": "질문 속 동아리명과 문서 속 동아리명에 같은 단위 벡터 부여",
+    "copy_pretraining_steps": 80,
+    "training_candidates": 4,
+    "inference_candidates": 2,
+    "records": [
+      "도서부 모임은 북쪽방, 화요일입니다.",
+      "과학부 모임은 동쪽방, 수요일입니다.",
+      "방송부 모임은 남쪽방, 목요일입니다.",
+      "체육부 모임은 서쪽방, 월요일입니다."
+    ],
+    "training_nll": [
+      [
+        0,
+        0.7437
+      ],
+      [
+        50,
+        0.13403
+      ],
+      [
+        100,
+        0.05363
+      ],
+      [
+        200,
+        0.0207
+      ]
+    ],
+    "selected_records": [
+      [
+        "도서부",
+        "과학부"
+      ],
+      [
+        "과학부",
+        "도서부"
+      ],
+      [
+        "방송부",
+        "과학부"
+      ],
+      [
+        "체육부",
+        "과학부"
+      ]
+    ],
+    "training_queries_correct": 4,
+    "queries_scored": 4,
+    "original": [
+      "북쪽방",
+      "화요일"
+    ],
+    "after_record_edit": [
+      "서쪽방",
+      "화요일"
+    ],
+    "parameters_unchanged": true,
+    "copy_gate": 0.90218,
+    "token_generator": "학습한 복사 게이트와 어휘 분포의 혼합",
+    "experiment": "교내 가상 기록 4개를 이용한 훈련 및 기록 교체 실험"
+  },
+  {
+    "variant": "token",
+    "training_index_layouts": 1,
+    "edit_all_fields_match": false,
+    "initial_query_encoding": "질문 속 동아리명과 문서 속 동아리명에 같은 단위 벡터 부여",
+    "copy_pretraining_steps": 80,
+    "training_candidates": 4,
+    "inference_candidates": 2,
+    "records": [
+      "도서부 모임은 북쪽방, 화요일입니다.",
+      "과학부 모임은 동쪽방, 수요일입니다.",
+      "방송부 모임은 남쪽방, 목요일입니다.",
+      "체육부 모임은 서쪽방, 월요일입니다."
+    ],
+    "training_nll": [
+      [
+        0,
+        1.48737
+      ],
+      [
+        50,
+        0.23718
+      ],
+      [
+        100,
+        0.08518
+      ],
+      [
+        200,
+        0.03302
+      ]
+    ],
+    "selected_records": [
+      [
+        "도서부",
+        "체육부"
+      ],
+      [
+        "과학부",
+        "체육부"
+      ],
+      [
+        "방송부",
+        "과학부"
+      ],
+      [
+        "체육부",
+        "방송부"
+      ]
+    ],
+    "training_queries_correct": 4,
+    "queries_scored": 4,
+    "original": [
+      "북쪽방",
+      "화요일"
+    ],
+    "after_record_edit": [
+      "서쪽방",
+      "월요일"
+    ],
+    "parameters_unchanged": true,
+    "copy_gate": 0.151933,
+    "token_generator": "학습한 복사 게이트와 어휘 분포의 혼합",
+    "experiment": "교내 가상 기록 4개를 이용한 훈련 및 기록 교체 실험"
+  },
+  {
+    "variant": "sequence",
+    "training_index_layouts": 16,
+    "edit_all_fields_match": true,
+    "initial_query_encoding": "질문 속 동아리명과 문서 속 동아리명에 같은 단위 벡터 부여",
+    "copy_pretraining_steps": 80,
+    "training_candidates": 4,
+    "inference_candidates": 2,
+    "records": [
+      "도서부 모임은 북쪽방, 화요일입니다.",
+      "과학부 모임은 동쪽방, 수요일입니다.",
+      "방송부 모임은 남쪽방, 목요일입니다.",
+      "체육부 모임은 서쪽방, 월요일입니다."
+    ],
+    "training_nll": [
+      [
+        0,
+        0.7437
+      ],
+      [
+        50,
+        0.13403
+      ],
+      [
+        100,
+        0.05363
+      ],
+      [
+        200,
+        0.0207
+      ]
+    ],
+    "selected_records": [
+      [
+        "도서부",
+        "과학부"
+      ],
+      [
+        "과학부",
+        "도서부"
+      ],
+      [
+        "방송부",
+        "과학부"
+      ],
+      [
+        "체육부",
+        "과학부"
+      ]
+    ],
+    "training_queries_correct": 4,
+    "queries_scored": 4,
+    "original": [
+      "북쪽방",
+      "화요일"
+    ],
+    "after_record_edit": [
+      "서쪽방",
+      "화요일"
+    ],
+    "parameters_unchanged": true,
+    "copy_gate": 0.903415,
+    "token_generator": "학습한 복사 게이트와 어휘 분포의 혼합",
+    "experiment": "교내 가상 기록 4개를 이용한 훈련 및 기록 교체 실험"
+  },
+  {
+    "variant": "token",
+    "training_index_layouts": 16,
+    "edit_all_fields_match": true,
+    "initial_query_encoding": "질문 속 동아리명과 문서 속 동아리명에 같은 단위 벡터 부여",
+    "copy_pretraining_steps": 80,
+    "training_candidates": 4,
+    "inference_candidates": 2,
+    "records": [
+      "도서부 모임은 북쪽방, 화요일입니다.",
+      "과학부 모임은 동쪽방, 수요일입니다.",
+      "방송부 모임은 남쪽방, 목요일입니다.",
+      "체육부 모임은 서쪽방, 월요일입니다."
+    ],
+    "training_nll": [
+      [
+        0,
+        1.48737
+      ],
+      [
+        50,
+        0.26806
+      ],
+      [
+        100,
+        0.10727
+      ],
+      [
+        200,
+        0.04139
+      ]
+    ],
+    "selected_records": [
+      [
+        "도서부",
+        "과학부"
+      ],
+      [
+        "과학부",
+        "도서부"
+      ],
+      [
+        "방송부",
+        "도서부"
+      ],
+      [
+        "체육부",
+        "과학부"
+      ]
+    ],
+    "training_queries_correct": 4,
+    "queries_scored": 4,
+    "original": [
+      "북쪽방",
+      "화요일"
+    ],
+    "after_record_edit": [
+      "서쪽방",
+      "화요일"
+    ],
+    "parameters_unchanged": true,
+    "copy_gate": 0.903684,
+    "token_generator": "학습한 복사 게이트와 어휘 분포의 혼합",
+    "experiment": "교내 가상 기록 4개를 이용한 훈련 및 기록 교체 실험"
+  }
+]
